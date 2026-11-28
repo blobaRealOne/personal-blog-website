@@ -10,7 +10,7 @@ wheels/
 # Virtual environments
 .venv
 
-# Projects files
+# Project files
 src/articles/
 src/logfile.log
 src/logfile.log.*
