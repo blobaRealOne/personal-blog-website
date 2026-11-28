@@ -4,6 +4,7 @@ Provides a base test case that temporarily replaces application
 logger handlers and restores the original logging configuration
 after each test.
 """
+
 import logging
 import unittest
 from typing import override
@@ -22,6 +23,7 @@ class IsolatedLoggingTestCase(unittest.TestCase):
     such as ``assertLogs``, without writing test-generated messages
     to the application's configured log files.
     """
+
     @override
     def setUp(self):
         """Save and isolate the application logger configuration.
