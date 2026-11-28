@@ -9,7 +9,7 @@ Project idea based from [roadmap.sh](https://roadmap.sh/projects/personal-blog).
 <p align="center">
     <img src=".github/images/main-page.png"
     width="48%" alt="Main page">
-    <img src".github/images/article-page.png"
+    <img src=".github/images/article-page.png"
     width="48%" alt="Article page">
 </p>
 
