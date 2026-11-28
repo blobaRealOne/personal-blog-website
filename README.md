@@ -4,6 +4,15 @@ Simple self-hosted blog website with admin panel.
 
 Project idea based from [roadmap.sh](https://roadmap.sh/projects/personal-blog).
 
+## Preview
+
+<p align="center">
+    <img src=".github/images/main-page.png"
+    width="48%" alt="Main page">
+    <img src".github/images/article-page.png"
+    width="48%" alt="Article page">
+</p>
+
 > [!WARNING]
 > This probably should be obvious, but this project is not production-ready.
 
